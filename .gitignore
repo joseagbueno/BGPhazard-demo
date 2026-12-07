@@ -1,0 +1,6 @@
+.Renviron
+.Rhistory
+.Rproj.user/
+.quarto/
+index_files/
+*.log
